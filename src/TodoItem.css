@@ -1,0 +1,54 @@
+/* src/TodoItem.css */
+.todo-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+  gap: 12px; /* Adds space between checkbox and text */
+}
+
+/* This is the key part: it grows to take up all available space */
+.todo-item span {
+  flex-grow: 1;
+}
+
+.todo-item span.completed {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+/* This new container will hold our buttons */
+.buttons-container {
+  display: flex;
+  gap: 8px; /* Adds space between the buttons */
+}
+
+.delete-button {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.edit-button, .save-button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.save-button {
+  background-color: #2ecc71;
+}
+
+.edit-input {
+  flex-grow: 1;
+  border: 1px solid #ddd;
+  padding: 8px;
+  border-radius: 5px;
+  font-size: 1rem;
+}
